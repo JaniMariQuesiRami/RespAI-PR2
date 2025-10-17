@@ -1,0 +1,81 @@
+[
+  {
+    "movie": "Oppenheimer",
+    "year": 2023,
+    "imdb_id": "tt15398776",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Oppenheimer_2023.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Barbie",
+    "year": 2023,
+    "imdb_id": "tt1517268",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Barbie_2023.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Avengers: Endgame",
+    "year": 2019,
+    "imdb_id": "tt4154796",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Avengers_Endgame_2019.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "The Batman",
+    "year": 2022,
+    "imdb_id": "tt1877830",
+    "reviews": 250,
+    "file": "PR2/data/reviews/The_Batman_2022.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Dune: Part One",
+    "year": 2021,
+    "imdb_id": "tt26183914",
+    "reviews": 0,
+    "status": "Sin reseñas"
+  },
+  {
+    "movie": "Star Wars: The Last Jedi",
+    "year": 2017,
+    "imdb_id": "tt2527336",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Star_Wars_The_Last_Jedi_2017.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Joker",
+    "year": 2019,
+    "imdb_id": "tt7286456",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Joker_2019.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Spider-Man: No Way Home",
+    "year": 2021,
+    "imdb_id": "tt10872600",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Spider-Man_No_Way_Home_2021.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Black Panther",
+    "year": 2018,
+    "imdb_id": "tt1825683",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Black_Panther_2018.csv",
+    "status": "Exitoso"
+  },
+  {
+    "movie": "Tenet",
+    "year": 2020,
+    "imdb_id": "tt6723592",
+    "reviews": 250,
+    "file": "PR2/data/reviews/Tenet_2020.csv",
+    "status": "Exitoso"
+  }
+]
